@@ -1,0 +1,32 @@
+.footer {
+  background: var(--color-primary-dark);
+  color: #d1d5db;
+  margin-top: 3rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  padding: 3rem 0 2rem;
+}
+
+.footer h4 {
+  color: var(--color-accent);
+  margin-bottom: 0.75rem;
+}
+
+.footer p {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid #374151;
+  font-size: 0.85rem;
+}

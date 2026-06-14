@@ -1,0 +1,35 @@
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.table-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-icon {
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  padding: 0.35rem;
+  border-radius: 4px;
+  transition: var(--transition);
+}
+
+.btn-icon.edit {
+  color: var(--color-info);
+}
+
+.btn-icon.delete {
+  color: var(--color-danger);
+}
+
+.btn-icon:hover {
+  background: var(--color-border);
+}
+
+.empty-message {
+  text-align: center;
+  color: var(--color-text-light);
+  padding: 2rem;
+}
